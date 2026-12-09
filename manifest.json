@@ -1,0 +1,9 @@
+{
+  "id": "tasknotes-short-id",
+  "name": "TaskNotes Short ID",
+  "version": "0.1.0",
+  "minAppVersion": "1.9.0",
+  "description": "Gives every TaskNotes task a sequential number in the 'num' property.",
+  "author": "Carlos Morette",
+  "isDesktopOnly": false
+}
